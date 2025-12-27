@@ -1,0 +1,3 @@
+product_page:
+    path: /product
+    controller: App\Controller\ProductController::index
